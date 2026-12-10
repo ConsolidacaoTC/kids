@@ -56,7 +56,6 @@ function aviso(msg, erro) {
 function telaEscolha() {
   var h = '';
   h += '<div class="hero">';
-  h += '<img class="hero-logo" src="img/lagoinha-kids.png" alt="Lagoinha Kids">';
   h += '<p class="hero-sub">Qual sala você está atendendo hoje?</p>';
   h += '</div>';
 

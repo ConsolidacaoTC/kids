@@ -76,7 +76,6 @@ function telaInicio() {
   var h = '';
 
   h += '<div class="hero">';
-  h += '<img class="hero-logo" src="img/lagoinha-kids.png" alt="Lagoinha Kids">';
   h += '<p class="hero-sub">Bem-vindo! Aqui você faz o check-in do seu filho antes do culto.</p>';
   h += '</div>';
 
